@@ -18,7 +18,7 @@ Para realizar os testes de forma segura, foi montado um ambiente com duas máqui
 
 - **VirtualBox:** programa utilizado para criar e executar máquinas virtuais no computador.
 - **Kali Linux:** sistema operacional voltado para testes de segurança, que possui diversas ferramentas utilizadas em auditorias.
-- **Medusa:** ferramenta de linha de comando que automatiza tentativas de autenticação utilizando listas de usuários e senhas (*wordlists*).
+- **Medusa:** ferramenta de linha de comando que automatiza tentativas de autenticação utilizando listas de usuários e senhas .
 - **Metasploitable 2:** máquina virtual criada propositalmente com vulnerabilidades para fins de estudo. Ela possui serviços como FTP e SMB disponíveis para testes.
 - **DVWA (Damn Vulnerable Web Application):** aplicação web propositalmente vulnerável, utilizada para praticar testes de segurança em páginas de login e outros recursos web.
 
